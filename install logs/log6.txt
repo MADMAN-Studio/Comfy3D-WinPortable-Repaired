@@ -1,0 +1,11 @@
+Processing d:\comfy3d_winportable\extras\diffoctreerast
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Building wheels for collected packages: diffoctreerast
+  Building wheel for diffoctreerast (setup.py): started
+  Building wheel for diffoctreerast (setup.py): finished with status 'done'
+  Created wheel for diffoctreerast: filename=diffoctreerast-0.0.0-cp312-cp312-win_amd64.whl size=822706 sha256=f52d5f3b85844a047d7eaedc472932a41ffb79473fa998d575e305d6d83cef88
+  Stored in directory: C:\Users\Prototyp\AppData\Local\Temp\pip-ephem-wheel-cache-4yn96381\wheels\d6\30\6f\0279a8fa15e0f1755caef1f84930501f3d651bd1449e130007
+Successfully built diffoctreerast
+Installing collected packages: diffoctreerast
+Successfully installed diffoctreerast-0.0.0
