@@ -1,0 +1,15 @@
+Processing d:\comfy3d_winportable\extras\vox2seq
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Building wheels for collected packages: vox2seq
+  Building wheel for vox2seq (setup.py): started
+  Building wheel for vox2seq (setup.py): finished with status 'done'
+  Created wheel for vox2seq: filename=vox2seq-0.0.0-cp312-cp312-win_amd64.whl size=103919 sha256=f926ff7268b3bd05d4f6181e9c4230961ef84fba00a4cf3292973b283793621d
+  Stored in directory: C:\Users\Prototyp\AppData\Local\Temp\pip-ephem-wheel-cache-l9ij06zc\wheels\12\eb\25\9ad1dad68c75eb76171b6da50d9a711e63a23fdc962e5ce5e2
+Successfully built vox2seq
+Installing collected packages: vox2seq
+  Attempting uninstall: vox2seq
+    Found existing installation: vox2seq 0.0.0
+    Uninstalling vox2seq-0.0.0:
+      Successfully uninstalled vox2seq-0.0.0
+Successfully installed vox2seq-0.0.0

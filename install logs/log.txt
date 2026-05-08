@@ -1,0 +1,25 @@
+
+D:\Comfy3D_WinPortable>set TORCH_CUDA_ARCH_LIST=8.6 
+
+D:\Comfy3D_WinPortable>set CMAKE_ARGS=-DBUILD_opencv_world=ON -DWITH_CUDA=ON -DCUDA_FAST_MATH=ON -DWITH_CUBLAS=ON -DWITH_NVCUVID=ON 
+
+D:\Comfy3D_WinPortable>set PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\libnvvp;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\libnvvp;c:\Users\Prototyp\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Mozilla Firefox;C:\Program Files\Microsoft MPI\Bin\;C:\Program Files (x86)\Razer Chroma SDK\bin;C:\Program Files\Razer Chroma SDK\bin;C:\Program Files (x86)\Razer\ChromaBroadcast\bin;C:\Program Files\Razer\ChromaBroadcast\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Program Files\dotnet\;C:\Program Files\Process Lasso\;C:\Program Files\NVIDIA Corporation\;C:\Program Files\FFmpeg\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\SoundSwitch;C:\Program Files\eSpeak NG\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2025.1.1\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Program Files\CMake\bin;C:\protoc\bin;C:\Program Files\PowerShell\7\;C:\Program Files\Topaz Labs LLC\Topaz Gigapixel\bin\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\Prototyp\.cargo\bin;C:\Users\Prototyp\miniconda3;C:\Users\Prototyp\miniconda3\Library\mingw-w64\bin;C:\Users\Prototyp\miniconda3\Library\usr\bin;C:\Users\Prototyp\miniconda3\Library\bin;C:\Users\Prototyp\miniconda3\Scripts;c:\Users\Prototyp\AppData\Local\Prog;C:\Users\Prototyp\AppData\Local\Microsoft\WindowsApps;C:\Users\Prototyp\.dotnet\tools;C:\Users\Prototyp\.lmstudio\bin;C:\Users\Prototyp\AppData\Local\Temp;C:\Users\Prototyp\AppData\Local\Programs\Ollama;C:\Users\Prototyp\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.0.1-full_build\bin;C:\Users\Prototyp\AppData\Local\Microsoft\WinGet\Packages\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\Prototyp\AppData\Roaming\npm;C:\Users\Prototyp\AppData\Local\Python\bin;C:\Users\Prototyp\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Prototyp\AppData\Local\Microsoft\WindowsApps;;D:\Comfy3D_WinPortable\\python_standalone\Scripts;D:\Comfy3D_WinPortable\\python_standalone\Scripts;D:\Comfy3D_WinPortable\\python_standalone\Scripts 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install --force-reinstall  .\extras\pytorch3d  1>log1.txt 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install --force-reinstall  .\extras\pointnet2_ops  1>log2.txt 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install --force-reinstall  .\extras\simple-knn  1>log3.txt 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install --force-reinstall  .\extras\diff-gaussian-rasterization  1>log4.txt 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install --force-reinstall  .\extras\vox2seq  1>log5.txt 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install  .\extras\diffoctreerast  1>log6.txt 
+
+D:\Comfy3D_WinPortable>.\python_standalone\python.exe -s -m pip install numpy==1.26.4  1>log7.txt 
+
+D:\Comfy3D_WinPortable>IF NOT EXIST "C:\Users\Prototyp\.u2net\u2net.onnx" (IF EXIST ".\extras\u2net.onnx" (
+mkdir "C:\Users\Prototyp\.u2net"  2>nul  
+ copy ".\extras\u2net.onnx" "C:\Users\Prototyp\.u2net\u2net.onnx" 
+) ) 
