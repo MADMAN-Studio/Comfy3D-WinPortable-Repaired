@@ -1,1 +1,0 @@
-Requirement already satisfied: numpy==1.26.4 in d:\comfy3d_winportable\python_standalone\lib\site-packages (1.26.4)
